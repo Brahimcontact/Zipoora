@@ -4,12 +4,12 @@
     "app_open": {
       "enabled": true,
       "min_background_seconds": 20,
-      "cooldown_seconds": 240
+      "cooldown_seconds": 30
     },
     "interstitial": {
       "enabled": true,
       "after_actions": 5,
-      "min_interval_seconds": 60
+      "min_interval_seconds": 30
     },
     "native": {
       "enabled": true
@@ -18,14 +18,14 @@
       "enabled": true
     },
     "banner": {
-      "enabled": false
+      "enabled": true
     },
     "admob_ids": {
-      "app_open": "",
-      "interstitial": "",
-      "native": "",
-      "rewarded": "",
-      "banner": ""
+      "app_open": "ca-app-pub-3940256099942544/9257395921",
+      "interstitial": "ca-app-pub-3940256099942544/1033173712",
+      "native": "ca-app-pub-3940256099942544/2247696110",
+      "rewarded": "ca-app-pub-3940256099942544/5224354917",
+      "banner": "ca-app-pub-3940256099942544/9214589741"
     }
   },
   "rate_us": {
@@ -50,7 +50,7 @@
         "pro_tools": 60
       },
       "unlock_hours": {
-        "extra_theme": 24
+        "extra_theme": 1
       },
       "large_archive_mb": 500
     }
