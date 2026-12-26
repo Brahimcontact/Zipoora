@@ -1,1 +1,58 @@
-
+{
+  "ads": {
+    "enabled": true,
+    "app_open": {
+      "enabled": true,
+      "min_background_seconds": 20,
+      "cooldown_seconds": 240
+    },
+    "interstitial": {
+      "enabled": true,
+      "after_actions": 5,
+      "min_interval_seconds": 60
+    },
+    "native": {
+      "enabled": true
+    },
+    "rewarded": {
+      "enabled": true
+    },
+    "banner": {
+      "enabled": false
+    },
+    "admob_ids": {
+      "app_open": "",
+      "interstitial": "",
+      "native": "",
+      "rewarded": "",
+      "banner": ""
+    }
+  },
+  "rate_us": {
+    "min_actions": 3,
+    "min_days_since_install": 3,
+    "cooldown_days": 30,
+    "max_per_year": 3
+  },
+  "links": {
+    "terms": "https://amineappss.blogspot.com/p/terms-of-service.html",
+    "privacy": "",
+    "support": "https://amineappss.blogspot.com/p/contact-us.html",
+    "more_apps": "https://play.google.com/store/apps/dev?id=6036761162782587776",
+    "share_url": "https://play.google.com/store/apps/details?id=com.amineapps.zipora"
+  },
+  "features": {
+    "rewarded_unlocks": {
+      "pro_tools": true,
+      "large_archive": true,
+      "extra_theme": true,
+      "unlock_minutes": {
+        "pro_tools": 60
+      },
+      "unlock_hours": {
+        "extra_theme": 24
+      },
+      "large_archive_mb": 500
+    }
+  }
+}
